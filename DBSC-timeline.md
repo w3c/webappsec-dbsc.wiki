@@ -8,7 +8,7 @@ The end goal is to have an origin trial in Chrome by the end of 2024. We will at
 
 These milestones are behind a flag called #enable-standard-device-bound-session-credentials. It can be enabled in chrome://flags/.
 
-### Chrome 125
+### Chrome 126
 Registration working behind a flag. DBSC header detected, and signed registration request sent to websites.
 
 ### Chrome 127
