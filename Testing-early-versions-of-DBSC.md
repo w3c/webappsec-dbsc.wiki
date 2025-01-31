@@ -1,8 +1,7 @@
 How to try the current status of DBSC:
-- Must use OS Windows.
-- Download a recent Chrome or build yourself. To be able to send registrations with the latest header format canary 127.0.6532.0 or later is required. When building make sure it is a version after commit https://chromium.googlesource.com/chromium/src.git/+/1c76376ea47b7bd69a86e05bca48e9aa22806339.
-- Set the DBSC flag, it is called "Device Bound Session Credentials (Standard)", and can be set on [chrome://flags/](chrome://flags/)
-- To enable persistence for DBSC sessions, additionally enable the flag "Device Bound Session Credentials (Standard) Persistence"
-- Go to a webpage that sets the DBSC registration headers. There is an example that can be remixed (need to log in at [glitch.com](https://glitch.com) first) at [https://glitch.com/edit/#!/remix/decisive-malleable-snagglefoot](https://glitch.com/edit/#!/remix/decisive-malleable-snagglefoot). If using this the registration request will come to "/internal/StartSession".
+- Must use Windows, Mac, or Linux. On Mac or Linux, you must enable the chrome://flags entry enable-bound-session-credentials-software-keys-for-manual-testing. This flag eliminates any security from DBSC, but allows for broader testing. 
+- Download a recent Chrome or build yourself. Official releases after version 134.0.6988.0 or local builds after https://chromium.googlesource.com/chromium/src.git/+/00256d047d3cd331085b09f5e4d417bc3b35681c are expected to support basic refresh flows.
+- Set the chrome://flags entries enable-standard-device-bound-session-credentials and enable-standard-device-bound-session-persistence.
+- Go to a webpage that sets the DBSC registration headers. A test server is provided at https://dbsc-prototype-server.glitch.me/
 
-Any questions please open an issue here or email kristianm@google.com.
+Any questions please open an issue here or email drubery@google.com.
