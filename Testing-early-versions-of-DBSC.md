@@ -1,5 +1,6 @@
 How to try the current status of DBSC:
-- Must use Windows, Mac, or Linux. On Mac or Linux, you must enable the chrome://flags entry `enable-bound-session-credentials-software-keys-for-manual-testing`. This flag eliminates any security guarantees from DBSC, but allows for broader testing. 
+- Must use Windows, Mac, or Linux. On Mac or Linux, you must enable the chrome://flags entry `enable-bound-session-credentials-software-keys-for-manual-testing`. This flag eliminates any security guarantees from DBSC, but allows for broader testing.
+  - Note that the software keys enabled by `enable-bound-session-credentials-software-keys-for-manual-testing` only support ES256 
 - Download a recent Chrome or build yourself. Official releases after version 134.0.6988.0 or local builds after https://chromium.googlesource.com/chromium/src.git/+/00256d047d3cd331085b09f5e4d417bc3b35681c are expected to support basic refresh flows.
 - Set the chrome://flags entries `enable-standard-device-bound-session-credentials` and `enable-standard-device-bound-session-persistence`.
   - Note: starting in M135 it's recommended to set `enable-standard-device-bound-session-credentials` to "Enabled - Without Origin Trial tokens" and `enable-standard-device-bound-session-credentials-refresh quota` to "Disabled"
