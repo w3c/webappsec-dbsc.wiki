@@ -6,6 +6,8 @@ How to try the current status of DBSC:
   - Note: starting in M135 it's recommended to set `enable-standard-device-bound-session-credentials` to "Enabled - Without Origin Trial tokens" and `enable-standard-device-bound-session-credentials-refresh quota` to "Disabled"
 - Go to a webpage that sets the DBSC registration headers. A test server is provided at https://dbsc-prototype-server.glitch.me/
 
+If you're participating in the Origin Trial, we encourage you to check the [changelog](https://github.com/w3c/webappsec-dbsc/wiki/Chrome-Changelog) regularly for any updates to Chrome. We will aim to minimize backwards-incompatible changes, but the API is still under active development.
+
 Debugging tips:
 - DBSC requests are not currently integrated with DevTools. They can be directly inspected via chrome://net-export
 - UMA histograms can help debug DBSC. To use them:
