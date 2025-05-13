@@ -9,6 +9,7 @@ How to try the current status of DBSC:
 If you're participating in the Origin Trial, we encourage you to check the [changelog](https://github.com/w3c/webappsec-dbsc/wiki/Chrome-Changelog) regularly for any updates to Chrome. We will aim to minimize backwards-incompatible changes, but the API is still under active development.
 
 Debugging tips:
+- Chrome is not currently fully compliant with the spec. See [here](https://issues.chromium.org/hotlists/6965438) for known deficiencies. 
 - DBSC requests are not currently integrated with DevTools. They can be directly inspected via chrome://net-export
 - UMA histograms can help debug DBSC. To use them:
   - Open chrome://histograms/#Net.DeviceBoundSessions and switch to Monitoring Mode
