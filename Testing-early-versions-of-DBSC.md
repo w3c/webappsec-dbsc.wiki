@@ -4,7 +4,7 @@ How to try the current status of DBSC:
 - Download a recent Chrome or build yourself. Official releases after version 134.0.6988.0 or local builds after https://chromium.googlesource.com/chromium/src.git/+/00256d047d3cd331085b09f5e4d417bc3b35681c are expected to support basic refresh flows.
 - Set the chrome://flags entries `enable-standard-device-bound-session-credentials` and `enable-standard-device-bound-session-persistence`.
   - Note: starting in M135 it's recommended to set `enable-standard-device-bound-session-credentials` to "Enabled - Without Origin Trial tokens" and `enable-standard-device-bound-session-credentials-refresh quota` to "Disabled"
-- Go to a webpage that sets the DBSC registration headers. A test server is provided at https://dbsc-prototype-server.glitch.me/ (Note: with the upcoming deprecation of Glitch, we've started a new server at https://drubery-dbsc-test-server.deno.dev/)
+- Go to a webpage that sets the DBSC registration headers. A test server is provided at https://drubery-dbsc-test-server.deno.dev/
 
 If you're participating in the Origin Trial, we encourage you to check the [changelog](https://github.com/w3c/webappsec-dbsc/wiki/Chrome-Changelog) regularly for any updates to Chrome. We will aim to minimize backwards-incompatible changes, but the API is still under active development.
 
