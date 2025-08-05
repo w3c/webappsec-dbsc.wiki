@@ -13,5 +13,4 @@ The part of the code interfacing with the network code can be found [in net/devi
 There is a currently a Google prototype to prove the concept and see how well it works on a large scale. This is currently fully deployed to all Chrome users, and the code [lives in chrome/browser/signin.](https://source.chromium.org/chromium/chromium/src/+/main:chrome/browser/signin/bound_session_credentials/)
 
 # Server prototype
-To test that the code is working there is a server prototype at [https://dbsc-prototype-server.glitch.me](https://dbsc-prototype-server.glitch.me/). The code can be found at [https://glitch.com/edit/#!/dbsc-prototype-server](
-https://glitch.com/edit/#!/dbsc-prototype-server), it is public and can be remixed. Currently it can be used to register a new session with the right headers.
+To test that the code is working there is a server prototype at [https://drubery-dbsc-test-server.deno.dev/](https://drubery-dbsc-test-server.deno.dev/). The code can be found at [https://github.com/drubery/dbsc-test-server](https://github.com/drubery/dbsc-test-server). Currently it can be used to register a new session with the right headers.
