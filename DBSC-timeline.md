@@ -2,4 +2,4 @@
 
 This page has been replaced with the announcement email list here: https://groups.google.com/a/chromium.org/g/dbsc-announce
 
-The goal is to have an origin trial in Q1 or Q2 2025 with focus on the shape of the API.
+We will run an Origin Trial from M135 to M139 for initial testing, then from M142 to M144 to finalize performance. We aim to launch in M145.
