@@ -8,6 +8,8 @@ This gives a short summary of what sites need to do to accommodate the changes b
 - https://crbug.com/406034853 - Allow all matching sessions to attempt to refresh even if one session's refresh failed
 - https://crbug.com/407549284 - JWT typ should be dbsc+jwt
 - https://crbug.com/407752630 - Include `sub` in JWTs
+- https://crbug.com/438783634 - Use cached challenges during refresh for challenge handling instead of re-reading from refresh response
+- https://crbug.com/438612663 - domain and path attributes in scope rules should be optional
 
 ## Forwards compatible:
 - https://crbug.com/433654029 - include_site should not be optional
