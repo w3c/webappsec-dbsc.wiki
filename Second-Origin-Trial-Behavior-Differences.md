@@ -28,6 +28,8 @@ This gives a short summary of what sites need to do to accommodate the changes b
   - Sites can serve both Sec-Session-* and Secure-Session-* headers to be forwards compatible
 - https://crbug.com/407801066 - Refresh should not allow change in session id
   - Sites need to do a full re-registration instead of trying to change the session id
+- https://crbug.com/442623885 - Update JWT fields
+  - Sites should only depend on the fields listed in the spec after https://github.com/w3c/webappsec-dbsc/pull/216
 
 ## Breaking changes
 - https://crbug.com/412265467 - Update challenge processing to use 403
